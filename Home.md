@@ -1,1 +1,1 @@
-Welcome to the zhamao-framework wiki!
+本项目文档请见：https://framework.zhamao.xin/
